@@ -1,0 +1,23 @@
+
+
+body {
+    background-color: #f3e6f5 !important;  /* pastel purple */
+    font-family: 'Segoe UI', sans-serif;
+}
+
+h1, h2, h3 {
+    color: #6a0dad;  /* deep purple */
+}
+
+/* Streamlit-specific classes */
+[data-testid="stAppViewContainer"] {
+    background-color: #f3e6f5 !important;  /* ensures the background of the whole app */
+}
+
+[data-testid="stHeader"] {
+    background-color: transparent;  /* makes the header blend in */
+}
+
+[data-testid="stSidebar"] {
+    background-color: #e6ccf2;  /* optional: pastel violet for sidebar */
+}
